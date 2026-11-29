@@ -1,5 +1,9 @@
 # astro-cart
 
+[![npm version](https://img.shields.io/npm/v/astro-cart.svg)](https://www.npmjs.com/package/astro-cart)
+[![CI](https://github.com/efimov-code/astro-cart/actions/workflows/ci.yml/badge.svg)](https://github.com/efimov-code/astro-cart/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+
 Универсальная, типобезопасная корзина для **Astro** на базе **React** и **Nanostores** с сохранением в `localStorage`, отказоустойчивой работой в WebView и синхронизацией между вкладками.
 
 Пакет спроектирован под островную архитектуру Astro: независимые React-острова работают с единым состоянием без обёрток вроде `<CartProvider>`, а ядро на чистом TypeScript можно подключать даже в нативных тегах `<script>` без загрузки бандла React.
@@ -122,7 +126,7 @@ const products = [
     {products.map((product) => (
       <div>
         <h3>{product.title}</h3>
-        <AddToCartButton client:load product={product} />
+        <AddToCartButton client:load product="{product}"/>
       </div>
     ))}
 
