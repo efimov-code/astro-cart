@@ -1,0 +1,67 @@
+{
+  "name": "astro-cart",
+  "version": "1.0.0",
+  "description": "Type-safe, SSR-safe universal shopping cart for Astro built on React and Nanostores",
+  "type": "module",
+  "sideEffects": false,
+  "keywords": [
+    "astro",
+    "cart",
+    "ecommerce",
+    "nanostores",
+    "react",
+    "typescript",
+    "islands"
+  ],
+  "author": "Andrey Efimov",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/efimov-code/astro-cart.git"
+  },
+  "homepage": "https://github.com/efimov-code/astro-cart#readme",
+  "bugs": {
+    "url": "https://github.com/efimov-code/astro-cart/issues"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "import": "./dist/react.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "MANUAL.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "prepublishOnly": "npm run test:run && npm run build"
+  },
+  "peerDependencies": {
+    "@nanostores/persistent": ">=0.10.0",
+    "@nanostores/react": ">=0.7.0",
+    "nanostores": ">=0.10.0",
+    "react": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@nanostores/persistent": "^0.10.1",
+    "@nanostores/react": "^0.7.3",
+    "@testing-library/react": "^16.3.3",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.3.0",
+    "happy-dom": "^21.0.4",
+    "nanostores": "^0.11.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.3.1",
+    "typescript": "^5.7.2",
+    "vitest": "^5.1.2"
+  }
+}
