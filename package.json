@@ -17,7 +17,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/efimov-code/astro-cart.git"
+    "url": "git+https://github.com/efimov-code/astro-cart.git"
   },
   "homepage": "https://github.com/efimov-code/astro-cart#readme",
   "bugs": {
